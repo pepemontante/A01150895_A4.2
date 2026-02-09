@@ -1,0 +1,6 @@
+acciona: 2
+hola: 4
+mexico: 1
+pepe: 2
+
+Tiempo: 0.00028014183044433594

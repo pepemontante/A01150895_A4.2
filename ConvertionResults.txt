@@ -1,0 +1,13 @@
+1 -> Binario: 1 Hex: 1
+2 -> Binario: 10 Hex: 2
+3 -> Binario: 11 Hex: 3
+3 -> Binario: 11 Hex: 3
+4 -> Binario: 100 Hex: 4
+5 -> Binario: 101 Hex: 5
+6 -> Binario: 110 Hex: 6
+7 -> Binario: 111 Hex: 7
+8 -> Binario: 1000 Hex: 8
+9 -> Binario: 1001 Hex: 9
+10 -> Binario: 1010 Hex: a
+
+Tiempo: 0.0002269744873046875
